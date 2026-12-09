@@ -1,5 +1,5 @@
 context:
-  version: "0.5.1"
+  version: "0.6.0"
 
 package:
   name: fsspec-browser
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fsspec-browser/fsspec_browser-${{ version }}.tar.gz
-  sha256: 7e6f948a38936238e48dbf32dacb0f5fd7be1e6e8650f965cf43065ef0632267
+  sha256: a58e4843037ec098058b71b6e83a8e7864ad758e6b601bb175097e686498ad71
 
 build:
   number: 0
